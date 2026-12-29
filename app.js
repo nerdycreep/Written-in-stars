@@ -146,7 +146,7 @@ function gift(){
    render();
    gift();
    confetti();
-   react('My Dearest, 'Ceyo!')
+   react('My Dearest Ceyo')
   },false,'primary'));
   return
  }
